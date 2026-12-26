@@ -1,0 +1,86 @@
+:root {
+  --ink: #17324d;
+  --muted: #52677a;
+  --line: #d5dfe7;
+  --accent: #0b6b62;
+  --soft: #f1f6f8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--soft);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+.page { max-width: 960px; margin: 0 auto; padding: 24px 20px; }
+
+header { display: flex; justify-content: space-between; align-items: center; }
+.brand { font-size: 1.4rem; }
+.demo-label {
+  padding: 4px 12px;
+  border-radius: 6px;
+  background: #ffe39a;
+  color: #4d3800;
+  font-weight: 600;
+}
+
+h1 { margin: 48px 0 4px; font-size: 2.4rem; line-height: 1.15; }
+h2 { margin: 0; font-size: 1.1rem; }
+.intro, .note, footer { color: var(--muted); }
+.intro { margin: 0; }
+.source { margin: 20px 0 10px; font-size: 0.9rem; font-weight: 600; color: var(--accent); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.card, .chat {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+.card { display: flex; flex-direction: column; align-items: flex-start; }
+.card p { flex: 1; margin: 8px 0 16px; }
+
+button, input { font: inherit; border-radius: 6px; padding: 9px 16px; }
+button {
+  border: 1px solid var(--accent);
+  background: white;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #e6f3f1; }
+button[type='submit'] { background: var(--accent); color: white; }
+button:disabled { opacity: 0.5; cursor: default; }
+:focus-visible { outline: 3px solid #5aa9e6; outline-offset: 2px; }
+
+.chat { margin-top: 20px; }
+.note { margin: 0; font-size: 0.9rem; }
+.chat ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 240px;
+  margin: 16px 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+.chat li {
+  max-width: 80%;
+  padding: 9px 14px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.bot { align-self: flex-start; background: var(--soft); }
+.user { align-self: flex-end; background: var(--accent); color: white; }
+
+form { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; border: 1px solid #8499aa; }
+footer { margin-top: 24px; font-size: 0.9rem; }
