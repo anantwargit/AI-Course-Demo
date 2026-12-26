@@ -1,0 +1,316 @@
+{
+  "agents": [
+    {
+      "id": "general",
+      "name": "General help",
+      "description": "Common questions about the demo shop",
+      "heading": "Hi there. What can I help you with?",
+      "placeholder": "Ask a question",
+      "data_source": null
+    },
+    {
+      "id": "orders",
+      "name": "Order assistance",
+      "description": "Track, list and cancel sample orders",
+      "heading": "Which order can I check for you?",
+      "placeholder": "Ask about an order, such as DEMO-1042",
+      "data_source": "orders"
+    },
+    {
+      "id": "complaints",
+      "name": "Complaint tracker",
+      "description": "Follow up on sample complaints",
+      "heading": "Let’s look into that complaint.",
+      "placeholder": "Ask about a complaint, such as CMP-201",
+      "data_source": "complaints"
+    },
+    {
+      "id": "competitors",
+      "name": "Competitive analyzer",
+      "description": "Compare the demo shop with made-up rivals",
+      "heading": "How do we compare?",
+      "placeholder": "Ask about prices, delivery or ratings",
+      "data_source": "competitors"
+    }
+  ],
+  "responses": [
+    {
+      "agent_id": "orders",
+      "prompt": "Show my recent orders",
+      "response": "Here are the sample orders on file.",
+      "keywords": [
+        "show",
+        "list",
+        "all",
+        "recent",
+        "history",
+        "orders"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "orders",
+      "prompt": "Which orders are delayed?",
+      "response": "These sample orders are running late.",
+      "keywords": [
+        "delay",
+        "late",
+        "stuck",
+        "waiting"
+      ],
+      "show_records": true,
+      "status_filter": "Delayed",
+      "sort_by": null
+    },
+    {
+      "agent_id": "orders",
+      "prompt": "Track order DEMO-1042",
+      "response": "Type an order number, such as DEMO-1042, and I’ll look it up.",
+      "keywords": [
+        "track",
+        "where",
+        "status",
+        "parcel",
+        "package",
+        "arrive"
+      ],
+      "show_records": false,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "orders",
+      "prompt": "Can I cancel an order?",
+      "response": "In this demo, you can cancel an order while it is being packed. Once it ships, you would return it instead.",
+      "keywords": [
+        "cancel",
+        "stop"
+      ],
+      "show_records": false,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "complaints",
+      "prompt": "Show all complaints",
+      "response": "Here are the sample complaints on file.",
+      "keywords": [
+        "show",
+        "list",
+        "all",
+        "complaints",
+        "history"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "complaints",
+      "prompt": "Which complaints are still open?",
+      "response": "These sample complaints are still open.",
+      "keywords": [
+        "open",
+        "pending",
+        "unresolved",
+        "waiting"
+      ],
+      "show_records": true,
+      "status_filter": "Open",
+      "sort_by": null
+    },
+    {
+      "agent_id": "complaints",
+      "prompt": "Check complaint CMP-201",
+      "response": "Type a complaint number, such as CMP-201, and I’ll look it up.",
+      "keywords": [
+        "check",
+        "status",
+        "track",
+        "update",
+        "progress"
+      ],
+      "show_records": false,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "complaints",
+      "prompt": "How do I raise a complaint?",
+      "response": "You would share the order number, what went wrong and how you’d like it fixed. This is a demo, so nothing is submitted.",
+      "keywords": [
+        "raise",
+        "new",
+        "file",
+        "report",
+        "submit",
+        "damaged",
+        "broken",
+        "wrong"
+      ],
+      "show_records": false,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "competitors",
+      "prompt": "Compare us with competitors",
+      "response": "Here is how the demo shop compares with three made-up rivals.",
+      "keywords": [
+        "compare",
+        "competitor",
+        "competition",
+        "rival",
+        "versus",
+        "analysis",
+        "analyze",
+        "strength"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": null
+    },
+    {
+      "agent_id": "competitors",
+      "prompt": "Who has the lowest prices?",
+      "response": "Here are the stores by average price, lowest first.",
+      "keywords": [
+        "price",
+        "pricing",
+        "cheap",
+        "cost",
+        "expensive",
+        "lowest"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": "average_price"
+    },
+    {
+      "agent_id": "competitors",
+      "prompt": "Who delivers fastest?",
+      "response": "Here are the stores by delivery time, fastest first.",
+      "keywords": [
+        "deliver",
+        "fast",
+        "shipping",
+        "quick",
+        "speed"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": "delivery_days"
+    },
+    {
+      "agent_id": "competitors",
+      "prompt": "Who is rated highest?",
+      "response": "Here are the stores by customer rating, highest first.",
+      "keywords": [
+        "rated",
+        "rating",
+        "review",
+        "best",
+        "highest"
+      ],
+      "show_records": true,
+      "status_filter": null,
+      "sort_by": "rating"
+    }
+  ],
+  "records": {
+    "orders": [
+      {
+        "order_number": "DEMO-1042",
+        "item": "Desk lamp",
+        "status": "On the way",
+        "delivery": "Arrives in 2 to 3 days"
+      },
+      {
+        "order_number": "DEMO-1043",
+        "item": "Blue kettle",
+        "status": "Delayed",
+        "delivery": "Now expected in 5 days"
+      },
+      {
+        "order_number": "DEMO-1044",
+        "item": "Yoga mat",
+        "status": "Being packed",
+        "delivery": "Ships tomorrow"
+      },
+      {
+        "order_number": "DEMO-1045",
+        "item": "Travel mug",
+        "status": "Delivered",
+        "delivery": "Left at the front door"
+      },
+      {
+        "order_number": "DEMO-1046",
+        "item": "Wall clock",
+        "status": "Delayed",
+        "delivery": "Now expected in 4 days"
+      }
+    ],
+    "complaints": [
+      {
+        "ticket_number": "CMP-201",
+        "issue": "Kettle arrived damaged",
+        "status": "Open",
+        "priority": "High",
+        "next_step": "Replacement is being arranged"
+      },
+      {
+        "ticket_number": "CMP-202",
+        "issue": "Refund not received",
+        "status": "Open",
+        "priority": "Medium",
+        "next_step": "Payments team is checking"
+      },
+      {
+        "ticket_number": "CMP-203",
+        "issue": "Wrong colour sent",
+        "status": "Resolved",
+        "priority": "Low",
+        "next_step": "Exchange completed"
+      },
+      {
+        "ticket_number": "CMP-204",
+        "issue": "Late delivery",
+        "status": "In progress",
+        "priority": "Medium",
+        "next_step": "Courier has been contacted"
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Brindlemoor Goods",
+        "average_price": 650,
+        "delivery_days": 5,
+        "rating": 4.1,
+        "strength": "Low prices"
+      },
+      {
+        "name": "Demo Shop (us)",
+        "average_price": 720,
+        "delivery_days": 3,
+        "rating": 4.4,
+        "strength": "Free returns"
+      },
+      {
+        "name": "Kitefall Stores",
+        "average_price": 810,
+        "delivery_days": 1,
+        "rating": 4.3,
+        "strength": "Fast delivery"
+      },
+      {
+        "name": "Ostrander & Pip",
+        "average_price": 940,
+        "delivery_days": 4,
+        "rating": 4.7,
+        "strength": "Premium quality"
+      }
+    ]
+  }
+}
